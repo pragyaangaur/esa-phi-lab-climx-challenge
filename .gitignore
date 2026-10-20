@@ -1,0 +1,20 @@
+# Competition data and everything derived from it (the rules forbid redistribution)
+data/
+cache/
+submissions/
+
+# Official ClimX repository, cloned separately
+reference_repo/
+
+# Local working notes and backups
+BRIEF.md
+HANDOFF.md
+TRACKER.md
+backup_*/
+
+# Python and numba caches, environments, editor files
+__pycache__/
+*.nbi
+*.nbc
+.venv/
+.DS_Store
