@@ -1,0 +1,47 @@
+p90x 0 float64
+p90x 2000 float64
+p90x 4000 float64
+p90x 6000 float64
+p90x 8000 float64
+p90x 10000 float64
+p90x 12000 float64
+p90x 14000 float64
+p90x 16000 float64
+p90x 18000 float64
+p90x 20000 float64
+p90x 22000 float64
+p90x 24000 float64
+p90x 26000 float64
+p10n 0 float64
+p10n 2000 float64
+p10n 4000 float64
+p10n 6000 float64
+p10n 8000 float64
+p10n 10000 float64
+p10n 12000 float64
+p10n 14000 float64
+p10n 16000 float64
+p10n 18000 float64
+p10n 20000 float64
+p10n 22000 float64
+p10n 24000 float64
+p10n 26000 float64
+p95pr 0 float64
+p95pr 2000 float64
+p95pr 4000 float64
+p95pr 6000 float64
+p95pr 8000 float64
+p95pr 10000 float64
+p95pr 12000 float64
+p95pr 14000 float64
+p95pr 16000 float64
+p95pr 18000 float64
+p95pr 20000 float64
+p95pr 22000 float64
+p95pr 24000 float64
+p95pr 26000 float64
+thresholds 95 s
+ssp126 (15, 86, 27871) 155 s
+ssp370 (15, 86, 27871) 155 s
+ssp585 (15, 86, 27871) 150 s
+historical (15, 165, 27871) 312 s
