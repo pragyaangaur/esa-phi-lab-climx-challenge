@@ -155,7 +155,7 @@ The gain is small but present in every fold, mostly in FD (+0.014 on ssp370, +0.
 
 ## Overnight options (19 October 2026)
 
-Each option was scored against v3 on the same folds with 50 realizations. Option 1 needs neighbouring cells, so it ran on all cells; the others ran on every third cell. `TRACKER.md` has the timeline.
+Each option was scored against v3 on the same folds with 50 realizations. Option 1 needs neighbouring cells, so it ran on all cells; the others ran on every third cell.
 
 | Option | Result | Against v3 |
 | --- | --- | --- |
@@ -200,7 +200,7 @@ The v2 submission (1,000 realizations) scored 0.0959, ranking 8th on 18 October,
 
 ## Last-stand ideas (19–20 October 2026)
 
-The five open ideas from `HANDOFF.md` were scored against v3 on the two-fold, every-third-cell subsample with 50 realizations, where v3 scores 0.1044 (reproduced in the same queue). `TRACKER.md` has the timeline, and the logs are `logs/last_*.log`.
+The five remaining ideas were scored against v3 on the two-fold, every-third-cell subsample with 50 realizations, where v3 scores 0.1044 (reproduced in the same queue). The logs are `logs/last_*.log`.
 
 | Idea | Run | Two-fold mean | ssp126 / ssp370 |
 | --- | --- | --- | --- |

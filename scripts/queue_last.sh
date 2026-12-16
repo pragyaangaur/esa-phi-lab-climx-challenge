@@ -1,5 +1,5 @@
 #!/bin/zsh
-# Last-stand queue (19-20 October 2026): the five open ideas from HANDOFF.md, each against v3
+# Last-stand queue (19-20 October 2026): the five remaining ideas, each against v3
 # on the two-fold, every-third-cell subsample with 50 realizations. Output in logs/last_*.log.
 cd "$(dirname "$0")/.."
 V3="dummy=1 h0=100 extra=noA qmap=1"

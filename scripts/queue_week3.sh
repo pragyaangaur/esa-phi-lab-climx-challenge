@@ -1,5 +1,5 @@
 #!/bin/zsh
-# Experiment queue run while the user is away. Each line appends to logs/queue_week3.log.
+# Unattended experiment queue. Each line appends to logs/queue_week3.log.
 cd "$(dirname "$0")/.."
 B="dummy=1 h0=100 extra=noA"
 run() { echo "== $*" >> logs/queue_week3.log; .venv/bin/python -I scripts/exp_draws.py src 50 3 ssp126,ssp370 "$@" 2>&1 | grep -v -e Warn -e cf_xarray >> logs/queue_week3.log; }

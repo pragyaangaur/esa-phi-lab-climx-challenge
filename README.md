@@ -4,6 +4,12 @@ This repository holds the solution of Pragyaan Gaur for [ClimX: Extreme-aware cl
 
 The emulator is statistical and runs on a laptop with 16 GB of RAM. It predicts a warming curve from the forcings, fits a forced daily mean for every land cell, and adds real weather from training years at a similar warming level. The temperature residuals are mapped through per-cell quantile curves that shift with warming. The indices are computed for every realization with an exact numba reimplementation of the official index code, and the final prediction is their unweighted mean over 1,000 realizations.
 
+## Status
+
+The competition closed on 15 December 2026. This repository is a finished research record and is not under active development. The final Kaggle submissions were v3 (public score 0.0982, 9th on the public leaderboard when it was submitted) and v2 (public score 0.0959). The code is released under the competition rules, which allowed publishing it after the deadline.
+
+Some limits are worth knowing before you reuse it. The pipeline needs about 130 GB of disk for the full-resolution data and runs as a sequence of scripts, not as one command. It outputs only the variables that the 15 indices need (`tas`, `tasmax`, `tasmin` and `pr`). The competition data are not included.
+
 ## Results
 
 Validation is leave-one-scenario-out (LOSO) on the three training SSPs. The model is fitted on the historical run plus two SSPs and scored on the third, with the official metric restricted to the 27,871 scored land cells. Full-resolution LOSO has tracked the public leaderboard closely: the public gain from v1 to v2 (+0.023) equals the LOSO gain.
